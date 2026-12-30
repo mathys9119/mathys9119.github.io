@@ -267,7 +267,7 @@ footer {
     background: var(--primary);
     color: #ffffff;
     margin-top: var(--footer-margin-top);
-    padding: 40px 20px;
+    padding: 20px 20px;
     text-align: center;
 }
 
